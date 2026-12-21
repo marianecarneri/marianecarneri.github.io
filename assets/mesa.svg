@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 535" fill="none" stroke="#201e32" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+ <defs>
+  <pattern id="stripe" width="24" height="24" patternUnits="userSpaceOnUse" patternTransform="rotate(-15)"><path fill="#fffaf0" stroke="none" d="M0 0h24v24H0z"/><path d="M0 4h24" stroke="#393ac5" stroke-width="6"/></pattern>
+  <path id="spark" d="M0-23Q2-3 18 0Q2 2 0 23Q-2 2-18 0Q-2-3 0-23Z"/>
+ </defs>
+ <path fill="#dedaFC" stroke="none" d="M133 442C61 419 25 343 87 285C12 185 88 103 188 120C207 7 345-1 382 92C480 32 575 118 534 220C634 281 569 392 503 401C446 515 227 517 133 442Z"/>
+ <g transform="translate(95 128) rotate(-12)">
+  <path fill="#fff8ec" d="M0 0h113v126H0z"/>
+  <path fill="#ffda68" stroke="none" d="M28-12h57v23H28z"/>
+  <path d="M17 35l5 5 10-12m-15 34 5 5 10-12M17 89l5 5 10-12" stroke="#393ac5" stroke-width="4"/>
+  <path d="M44 35h47M44 62h34M44 89h46"/>
+ </g>
+ <use href="#spark" x="66" y="94" fill="#ffda68"/><use href="#spark" x="516" y="251" fill="#fffaf0"/>
+ <path d="M212 100q19-27 44-31m-16-8 16 8-8 16M558 301l21-12m-18 27 22 1M60 258l-20-6m31-9-11-14" />
+ <!-- Hair, ribbon and profile -->
+ <path fill="#201e32" d="M413 182c41-9 78-50 62-81 18-49-49-84-79-39-39-4-50 51-29 71z"/>
+ <path d="M396 86q20-27 48-17m-23 32q24-23 42-11m-21 39q18-3 25-20" stroke="#8882ab" stroke-width="2"/>
+ <path fill="#ffda68" d="M375 104q60-9 68 58l-20 7-49-49z"/>
+ <path fill="#201e32" d="M270 167c-21-36 22-84 79-77 70-1 108 75 67 138-7 11-22 25-23 51l-73-37Z"/>
+ <path fill="#ffb995" d="M371 206q-11 48 30 62l-45 63-59-58q31-9 26-38-25 12-39-8-8-14-10-30l-14-5 14-23q-3-17 10-35c11 16 40 27 64 24l9 24c22-23 40 13 14 24Z"/>
+ <path fill="#201e32" d="M323 235q17-6 26-21-2 21-26 36Z"/>
+ <path d="M364 190q9-11 13-2m-94-26q7-6 16-2m-22 47q9 4 16-3"/>
+ <path d="M291 176v4" stroke-width="5"/>
+ <g stroke-width="3.5"><path d="M276 168q13-5 32 0 3 23-12 24-15 2-20-24Zm32 3 44 4m-77-3-12-2"/></g>
+ <path d="M364 203c-12 25 19 30 14 4" stroke="#c47a12" stroke-width="5"/>
+ <path d="M298 119q31 23 59 18m-12-31q53 6 64 54" stroke="#8882ab" stroke-width="2"/>
+ <!-- Jacket and folded sleeves -->
+ <path fill="#4042cf" d="M198 449q23-113 65-155 16-15 53-30 42 49 77-5 61 16 78 76l31 114Z"/>
+ <path fill="url(#stripe)" d="M312 269q39 48 81-9l-58 158Z"/>
+ <path fill="#5355e4" d="M315 255l-42 46 26 5-12 23 52 102-16-161Zm79-5-56 181 75-103-14-28 27-4Z"/>
+ <path d="M434 328l-12 63-38 23"/>
+ <path fill="#ffb995" d="M383 410l-55 3-43-18q-11-3-18 5l-21 24 18 8 77 4 51-2Z"/>
+ <path d="M264 423l17-15m-3 18 13-12"/>
+ <path fill="#5557ee" d="M436 337l-12 53-60 10 7 48q68 6 107-4c31-8 14-66-7-109"/>
+ <path fill="#fffaf0" d="M346 401l21-4 9 52-22-1Z"/>
+ <path d="M442 388l-18 2m48-16-5-17"/>
+ <path fill="#201e32" d="M37 450h531v4H37z"/>
+ <!-- Computer -->
+ <path fill="#fffaf0" d="M65 290h174q11 0 14 11l46 130h38q9 0 9 9v9H107L55 303q-4-13 10-13Z"/>
+ <path fill="#acafff" d="M62 290h170q11 0 14 11l46 130H101L55 303q-4-13 7-13Z"/>
+ <path d="M105 431h195"/>
+ <g transform="translate(174 364) skewX(18)" stroke="#3437c3" stroke-width="8"><path d="M0-21v42M-21 0h42M-15-15l30 30m0-30-30 30"/></g>
+ <!-- Cup -->
+ <path d="M549 390q35-8 29 15-3 14-31 15" stroke-width="7"/>
+ <path fill="#ffda68" d="M490 380h67l-7 57q-2 13-15 13h-22q-13 0-15-13Z"/>
+ <path d="M514 413q9 13 19 0m-19-10v2m17-2v2m-13-40c-19-18 11-18-1-36m17 34c-15-14 12-18 0-32"/>
+ <path d="M82 470h98m19 0h24m193 4h88" stroke-width="2"/>
+ <use href="#spark" x="504" y="78" fill="#ffda68"/><use href="#spark" transform="translate(539 104) scale(.52)" fill="#393ac5"/>
+</svg>
